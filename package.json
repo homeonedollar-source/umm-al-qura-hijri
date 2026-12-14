@@ -1,0 +1,11 @@
+{
+  "name": "umm-al-qura-hijri",
+  "version": "1.0.0",
+  "description": "Tiny, dependency-free Umm al-Qura (Saudi) Hijri <-> Gregorian date converter for 1300-1499 AH (1882-2076). Works in the browser and Node.js, no network.",
+  "main": "hijri-core.js",
+  "scripts": { "test": "node test.js" },
+  "keywords": ["hijri", "umm-al-qura", "islamic-calendar", "gregorian", "date-converter", "saudi-arabia", "ramadan", "arabic"],
+  "author": "Home One Dollar (https://homeonedollar.com)",
+  "homepage": "https://homeonedollar.com/hijri-date-converter.html",
+  "license": "MIT"
+}
